@@ -1,6 +1,6 @@
 # Илья Михайловский
 
-Разрабатываю ML-системы и backend на Python. Живу в Москве, английский C1.
+Applied AI Engineer / AI Product Engineer. В ReachFlow разрабатываю на Python LLM-агента для переписки с клиентами и проверяю качество его ответов на реальных диалогах. Живу в Москве, английский C1.
 
 [Telegram](https://t.me/Iluuuaaa) · [Почта](mailto:ilyamihailovsy@gmail.com) · [GitHub](https://github.com/iluuua) · [LinkedIn](https://www.linkedin.com/in/ilua/)
 
@@ -8,8 +8,8 @@
 
 | Направление | Резюме | Исходник |
 | --- | --- | --- |
-| ML Engineer · NLP и LLM | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovsky_Resume.pdf) | [XeLaTeX](src/cv.tex) |
 | Applied AI Engineer / AI Product Engineer | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovsky_Applied_AI_Product_Engineer.pdf) | [XeLaTeX](src/cv-applied-ai.tex) |
+| ML Engineer · NLP и LLM | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovsky_Resume.pdf) | [XeLaTeX](src/cv.tex) |
 | ML Engineer · English | [Download PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovskiy_Resume_EN.pdf) | [XeLaTeX](src/cv-en.tex) |
 | Python Backend Developer | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Mikhailovsky_Ilya_Python_Backend_CV_RU.pdf) | [XeLaTeX](src/cv-backend.tex) |
 
