@@ -15,7 +15,8 @@
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdfauthor={Илья Михайловский},pdftitle={Илья Михайловский | ML-инженер, NLP и LLM},pdflang=ru-RU}
+\providecommand{\cvtitle}{ML-инженер, NLP и LLM}
+\hypersetup{pdfauthor={Илья Михайловский},pdftitle={Илья Михайловский | \cvtitle},pdflang=ru-RU}
 \urlstyle{same}
 
 \titleformat{\section}{\fontsize{11.7}{13.5}\selectfont}{}{0pt}{\MakeUppercase}[\vspace{0.6pt}{\titlerule[0.45pt]}]
@@ -34,7 +35,7 @@
 {\centering
   {\fontsize{23}{26}\selectfont\bfseries Илья Михайловский}\par
   \vspace{1.5pt}
-  {\large ML-инженер, NLP и LLM}\par
+  {\large \cvtitle}\par
   \vspace{2pt}
   Москва\sep офис, гибрид или удалённо\sep английский C1\par
   \href{mailto:ilyamihailovsy@gmail.com}{\underline{ilyamihailovsy@gmail.com}}\sep
@@ -44,7 +45,7 @@
 
 \section{Опыт работы}
 \role{ReachFlow\normalfont\enspace\textit{Основатель и разработчик}\enspace\href{https://reachflow.tech}{\underline{reachflow.tech}}}{с января 2026}
-Сервис для отделов продаж, которые ведут переписку в Telegram.
+Разрабатываю на Python сервис для продаж в Telegram, других мессенджерах и соцсетях.
 \begin{itemize}
   \item Разработал диалогового LLM-агента с планированием и проверкой ответов по истории переписки. Сократил число вызовов классификатора с пяти до двух и объём входного текста на 38\% в типовом тестовом диалоге.
   \item Построил поиск клиентов в Telegram на основе обхода графа сообществ в ширину (BFS) и LLM-оценки сообщений. Подходящие контакты и сделки система добавляет в CRM без дублей.

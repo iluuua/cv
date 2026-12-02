@@ -9,12 +9,13 @@
 | Направление | Резюме | Исходник |
 | --- | --- | --- |
 | ML Engineer · NLP и LLM | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovsky_Resume.pdf) | [XeLaTeX](src/cv.tex) |
+| Applied AI Engineer / AI Product Engineer | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovsky_Applied_AI_Product_Engineer.pdf) | [XeLaTeX](src/cv-applied-ai.tex) |
 | ML Engineer · English | [Download PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Ilya_Mikhailovskiy_Resume_EN.pdf) | [XeLaTeX](src/cv-en.tex) |
 | Python Backend Developer | [Скачать PDF](https://github.com/iluuua/cv/raw/refs/heads/main/Mikhailovsky_Ilya_Python_Backend_CV_RU.pdf) | [XeLaTeX](src/cv-backend.tex) |
 
 ## Опыт
 
-**ReachFlow, основатель и разработчик.** С января 2026 года разрабатываю сервис для отделов продаж в Telegram. Построил поиск потенциальных клиентов по сообщениям и диалогового LLM-агента. Сократил число вызовов классификатора с пяти до двух, а объём входного текста в типовом тестовом диалоге уменьшился на 38%. Серверная часть работает на FastAPI и PostgreSQL. [ReachFlow](https://reachflow.tech)
+**ReachFlow, основатель и разработчик.** С января 2026 года разрабатываю на Python сервис для продаж в Telegram, других мессенджерах и соцсетях. Построил поиск потенциальных клиентов по сообщениям и диалогового LLM-агента. Сократил число вызовов классификатора с пяти до двух, а объём входного текста в типовом тестовом диалоге уменьшился на 38%. Серверная часть работает на FastAPI и PostgreSQL. [ReachFlow](https://reachflow.tech)
 
 **Delnovo, технический директор (июль 2023 — май 2026).** Подключил бота к базе знаний в PostgreSQL и Битрикс24. По оценке заказчика, бот автоматизировал около 80% типовых консультаций. Для другого клиента разработал API с OAuth для поиска по каталогу и настроил публикацию 89 страниц в Markdown для ИИ-агентов и в HTML для поисковых систем.
 
